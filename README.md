@@ -53,19 +53,19 @@ Retail leadership needed a reporting solution that could answer the following qu
 
 ### Power BI Dashboard
 
-![Power BI Dashboard](PowerBI_Dashboard.png)
+![Power BI Dashboard](Images/PowerBI_Dashboard.png.png)
 
 ### Excel Dashboard
 
-![Excel Dashboard](Excel_Dashboard.png)
+![Excel Dashboard](Images/Excel_Dashboard.png.png)
 
 ### SQL Database Diagram
 
-![SQL Database Diagram](SQL_Database_Diagram.png)
+![SQL Database Diagram](Images/SQL_Database_Diagram.png.png)
 
 ### SQL Regional Performance Analysis
 
-![SQL Regional Analysis](SQL_Revenue_Profit_By_Region.png)
+![SQL Regional Analysis](Images/SQL_Revenue_Profit_By_Region.png.png)
 
 ## Key Insights
 
